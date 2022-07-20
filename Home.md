@@ -1,6 +1,6 @@
 # Welcome to the Speech-To-Unreal wiki!
 
-Grab the [example project](https://github.com/SolarStormInteractive/SpeechToLife_Example) for a full example of usage which targets VR and non-VR for Windows and Android!
+Grab the [example project](https://github.com/SolarStormInteractive/SpeechToLife_Example) for a full example of usage which targets VR and non-VR for Windows and Android! Make sure you grab the correct branch for your project (ue_4.27 for 4 dev, and ue_5.0 for 5 dev).
 
 ## Index
 * [Info and Technical Specifications](https://github.com/SolarStormInteractive/SpeechToLife_Docs/wiki/Info-And-Technical)
