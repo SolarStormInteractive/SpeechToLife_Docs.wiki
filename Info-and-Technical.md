@@ -5,6 +5,9 @@
 * SpeechToUnrealEditor (Editor) For editor settings extension.
 * RapidFuzz (Runtime) A fuzzy string matching library
 
+### Extra Notes:
+* Blueprint Nativizable Tested (Unreal Engine 4 only)
+
 ## Supported Platforms
 * Development Platforms: Windows
 * Target Build Platforms: Windows, Android, OculusVR, SteamVR
