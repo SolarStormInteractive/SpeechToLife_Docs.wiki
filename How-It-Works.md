@@ -3,8 +3,8 @@ This document describes the plugin's runtime execution flow in detail. It might 
 Feel free to skip this document and move on to [Basic usage steps](https://github.com/SolarStormInteractive/SpeechToLife_Docs/wiki/Basic-Usage) and
 [Adding new speech models](https://github.com/SolarStormInteractive/SpeechToLife_Docs/wiki/Adding-Speech-Models).
 
-## Speech To Life Subsystem
-The Speech To Life Subsystem is the baseline for creating recognition sessions, defining locales (and their speech models), and setting the current locale.
+## SpeechToLife Subsystem
+The SpeechToLife Subsystem is the baseline for creating recognition sessions, defining locales (and their speech models), and setting the current locale.
 
 When you add a locale to the plugin you are modifying the SpeechToLifeSubsystem variable "Locales".
 
@@ -16,6 +16,15 @@ If 'DefaultLocale' is set, once all locales are determined SetLocale will be cal
 
 ### SetLocale
 <img src="https://github.com/SolarStormInteractive/SpeechToLife_Docs/blob/main/Images/set_locale_call.png">
+This call sets the current locale and once complete 
 
 ### CreateSpeechRecognitionSession (Advanced)
 This is an internal call only. It allows you to create a speech recognition session object in the C++ and handle it yourself. The SpeechToLifeComponent already does this for you and handles all of the feeding of audio sources, switching locale, etc so it is better to use that instead, but if you want to manage the session yourself you can call this to get a unique pointer to a new session (if one can be created using the current locale).
+
+## SpeechToLife Component
+
+## SpeechToLife Session
+
+## Audio Capture Extended
+
+## Audio Generator Synth Component
