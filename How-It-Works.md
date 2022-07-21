@@ -16,6 +16,7 @@ If 'DefaultLocale' is set, once all locales are determined SetLocale will be cal
 
 ### SetLocale
 <img src="https://github.com/SolarStormInteractive/SpeechToLife_Docs/blob/main/Images/setlocale_call.png">
+
 This is the primary set locale function call. This is how you switch the current global locale/model being used by speech recognition. When this is called if there is currently no other locale switch operation in progress the locales model will be prepared (and copied in the case of Android) and all SpeechToLife components will be told the model changed which causes them to tell their created speech recognition session to switch models to the newly set recognition model.
 
 ### CreateSpeechRecognitionSession (Advanced)
