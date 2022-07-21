@@ -2,7 +2,6 @@
 ### Considerations:
 * Speech recognition is completely offline and doesn't require an internet connection.
 * A speech model is around 40-80mb in size on average and needs to be completely loaded into memory to be used. You should include this in your memory budget when using this plugin.
-* The plugin by default only supports recognizing 1 language at a time. You can bypass this limitation by creating speech sessions manually in c++. The plugin was designed this way for simplicity's sake.
 * This plugin only supports Windows and Android platforms. Mac and iOS will come at a future time.
 * The plugin uses Vosk for voice recognition, but if there is interest / if I feel the need I will add new recognition systems. Vosk is great because it is offline, works on all platforms, and is fast.
 
