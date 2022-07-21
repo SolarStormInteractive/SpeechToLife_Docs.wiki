@@ -15,11 +15,12 @@ When the SpeechToLifeSubsystem gameinstance subsystem starts it runs through all
 If 'DefaultLocale' is set, once all locales are determined SetLocale will be called with 'DefaultLocale' as the parameter, basically setting the locale as early as possible, and you will no longer need to call SetLocale manually. It is probably a better approach to call SetLocale yourself instead of setting 'DefaultLocale' as this will let you set the locale for the user's preferred language instead of having SpeechToLife start with a locale and have to immediately switch afterward.
 
 ### SetLocale
-<img src="https://github.com/SolarStormInteractive/SpeechToLife_Docs/blob/main/Images/set_locale_call.png">
-This call sets the current locale and once complete 
+<img src="https://github.com/SolarStormInteractive/SpeechToLife_Docs/blob/main/Images/setlocale_call.png">
+This is the primary set locale function call. This is how you switch the current global locale/model being used by speech recognition. When this is called if there is currently no other locale switch operation in progress the locales model will be prepared (and copied in the case of Android) and all SpeechToLife components will be told the model changed which causes them to tell their created speech recognition session to switch models to the newly set recognition model.
 
 ### CreateSpeechRecognitionSession (Advanced)
-This is an internal call only. It allows you to create a speech recognition session object in the C++ and handle it yourself. The SpeechToLifeComponent already does this for you and handles all of the feeding of audio sources, switching locale, etc so it is better to use that instead, but if you want to manage the session yourself you can call this to get a unique pointer to a new session (if one can be created using the current locale).
+This is a native call only and not available in blueprint. It allows you to create a speech recognition session object and handle it yourself. The SpeechToLifeComponent already does this for you and handles all of the feeding of audio sources, switching locale, etc so it is better to use that instead, but if you want to manage the session yourself you can call this to get a unique pointer to a new session (if one can be created using the current locale). You can optionally pass in the recognizer and locale you want to use to create a session for a specific locale.
+It might be useful to do this if you want to recognize in many languages at once, however, there is a processing and memory cost when loading more than one model and having multiple recognizers.
 
 ## SpeechToLife Component
 
