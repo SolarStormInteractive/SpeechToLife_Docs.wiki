@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://github.com/SolarStormInteractive/SpeechToLife_Docs/blob/main/Images/Icon.png">
+  <img src="https://github.com/SolarStormInteractive/SpeechToLife_Docs/blob/main/Images/Icon128.png">
 </p>
 
 # Welcome to the Speech To Life wiki!
