@@ -26,9 +26,15 @@ It might be useful to do this if you want to recognize in many languages at once
 ## SpeechToLife Component
 This component wraps the underlying complexity of creating a voice recognition session, setting the model, and pulling results. You set the component to 'Active' when you want it to recognize and push results through the results callbacks, and 'Deactive' when you want it to stop recognizing. When SetLocale is called the component notices the change and updates its session with the new model.
 
+There are two advanced properties here 'LocaleOverride' and 'RecognizerOverride' which can be used to force this component to use a specific locale. This isn't advised as it is easier to let the component update with global locale changes from the game instance subsystem.
+
 ## SpeechToLife Session
-The speech recognition session is where the magic happens. Currently only vosk is implemented but in the future I might add 
+The base class SpeechToLifeSession contains the baseline interface to implement recognizers. The speech recognition session is where the magic happens. Currently, only Vosk is implemented but in the future, I might add other recognizers.
+
+Recognition sessions are Runnables so are threaded to prevent slowdown on the main game thread. All communication to them goes through queues and critical sections.
 
 ## Audio Capture Extended
+The Audio Capture Extended is a class that closely mocks Epics UAudioCapture object, however, contains a microphone level detector and allows switching the audio input device at runtime. The microphone detector is useful for presenting to the user that they are talking (highlighting a microphone icon for example) and setting the input device is great on Desktop where the user can have many microphones and you can setup a settings window to allow the user to choose the current device.
 
 ## Audio Generator Synth Component
+Audio Generator Synth Component is something I noticed was missing from Unreal Engine. It simply allows playing audio from an audio generator source, you can then pump this through submixes to create effects. I use this to make the 'Audio Capture Extended' generated microphone audio have a filter to make it sound like it is coming from a walkie-talkie.
