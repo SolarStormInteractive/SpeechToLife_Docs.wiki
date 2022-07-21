@@ -24,8 +24,10 @@ This is a native call only and not available in blueprint. It allows you to crea
 It might be useful to do this if you want to recognize in many languages at once, however, there is a processing and memory cost when loading more than one model and having multiple recognizers.
 
 ## SpeechToLife Component
+This component wraps the underlying complexity of creating a voice recognition session, setting the model, and pulling results. You set the component to 'Active' when you want it to recognize and push results through the results callbacks, and 'Deactive' when you want it to stop recognizing. When SetLocale is called the component notices the change and updates its session with the new model.
 
 ## SpeechToLife Session
+The speech recognition session is where the magic happens. Currently only vosk is implemented but in the future I might add 
 
 ## Audio Capture Extended
 
