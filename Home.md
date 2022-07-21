@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="https://github.com/SolarStormInteractive/SpeechToLife_Docs/tree/main/Images/Icon.png">
+</p>
 # Welcome to the Speech-To-Unreal wiki!
 Speech To Life is a voice recognition plugin for Unreal Engine 4/5 which gives you completely offline voice recognition for Windows and Android platforms. It includes a sentence fuzzy matching library to allow conversation selection like gameplay, but easily supports simple command control found in games like Phasmophobia where your voice causes actions/events to occur in the game world. This can be a very powerful mechanic in VR games where it adds an extra layer of 'presence' for that scenario.
 
