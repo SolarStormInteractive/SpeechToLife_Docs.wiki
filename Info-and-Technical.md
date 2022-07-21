@@ -19,6 +19,6 @@
 * Target Build Platforms: Windows, Android, OculusVR, SteamVR
 
 ## Third-Party Modules
-This plugin would not be possible without the amazing work done on the Kaldi and Vosk projects. This plugin also contains the RapidFuzz C++ library for matching recognizer output strings to developer check strings.
+This plugin would not be possible without the amazing work done on the Kaldi and Vosk projects. This plugin also contains the RapidFuzz C++ library for matching recognizer output sentence strings to strings pre-defined by the designer to be checked against.
 * Vosk : https://alphacephei.com/vosk/
 * RapidFuzz : https://github.com/maxbachmann/RapidFuzz
