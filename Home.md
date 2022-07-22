@@ -19,8 +19,8 @@ Grab the [example project](https://github.com/SolarStormInteractive/SpeechToLife
 * Fuzzy matching library included for large sentence matching
 
 ## Getting started and basic usage
-* [Basic usage steps](https://github.com/SolarStormInteractive/SpeechToLife_Docs/wiki/Basic-Usage)
 * [Adding new speech models](https://github.com/SolarStormInteractive/SpeechToLife_Docs/wiki/Adding-Speech-Models)
+* [Basic usage steps](https://github.com/SolarStormInteractive/SpeechToLife_Docs/wiki/Basic-Usage)
 * [Android platform details](https://github.com/SolarStormInteractive/SpeechToLife_Docs/wiki/Android-Details)
 
 ## Technical
