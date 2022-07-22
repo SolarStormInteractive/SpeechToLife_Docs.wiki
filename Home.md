@@ -11,6 +11,13 @@ Speech to Life can target Windows Desktop and Android mobile devices like the Oc
 
 Grab the [example project](https://github.com/SolarStormInteractive/SpeechToLife_Example) for a full example of usage which targets VR and non-VR for Windows and Android! Make sure you grab the correct branch for your project (ue_4.27 for 4 dev, and ue_5.0 for 5 dev).
 
+## Key Features
+* Offline, no internet required, voice recognition
+* Runs on Mobile Android Devices
+* Supports many languages
+* Performant threaded implementation
+* Fuzzy matching library included for large sentence matching
+
 ## Getting started and basic usage
 * [Basic usage steps](https://github.com/SolarStormInteractive/SpeechToLife_Docs/wiki/Basic-Usage)
 * [Adding new speech models](https://github.com/SolarStormInteractive/SpeechToLife_Docs/wiki/Adding-Speech-Models)
