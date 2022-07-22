@@ -31,7 +31,9 @@ I added a Text Render component in front of the character and set the text when 
 
 <img src="https://github.com/SolarStormInteractive/SpeechToLife_Docs/blob/main/Images/using_speech_result.png">
 
-And that is it! Basic speech recognition.
+And that is it! Basic speech recognition. Here is my screen playing in editor and saying "and that is how you set up basic speech recognition".
+
+<img src="https://github.com/SolarStormInteractive/SpeechToLife_Docs/blob/main/Images/basic_speech_recognition.png">
 
 If you want to fuzzy match results you can use the calls "GetFuzzyMatchBestResult" and "GetFuzzyMatchSimilarities". These functions let you check a result sentence or single word against an array of sentences or words. They return the best result index OR an array of similarity values.
 
