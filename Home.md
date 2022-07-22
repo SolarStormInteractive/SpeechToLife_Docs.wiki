@@ -28,4 +28,4 @@ Grab the [example project](https://github.com/SolarStormInteractive/SpeechToLife
 * [How the plugin works](https://github.com/SolarStormInteractive/SpeechToLife_Docs/wiki/How-It-Works)
 
 ## Extra
-* Visit the [Solar Storm Interactive discord]() to discuss the plugin, get help, and request features!
+* Visit the [Solar Storm Interactive discord](https://discord.gg/zBXM6VC4r8) to discuss the plugin, get help, and request features!
