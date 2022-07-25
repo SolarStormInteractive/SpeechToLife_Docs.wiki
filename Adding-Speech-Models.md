@@ -38,6 +38,15 @@ And the content browser should show the two models we added earlier:
 
 This is setup exactly as it can be found in the Example Project [here](https://github.com/SolarStormInteractive/SpeechToLife_Example)
 
+### Add the content directory to package settings
+
+Open project settings and under Project->Packaging add 'SpeechToLife' to the 'Additional Non-Asset Directories to Copy' array like so:
+
+<img src="https://github.com/SolarStormInteractive/SpeechToLife_Docs/blob/main/Images/package_settings.png">
+
+
+### Done
+
 And that is it! You have added English and Spanish recognition to your project. You can add other languages in the same way. In blueprint call SetLocale from the SpeechToLifeSubsystem:
 
 <img src="https://github.com/SolarStormInteractive/SpeechToLife_Docs/raw/main/Images/setlocale_call.png">
