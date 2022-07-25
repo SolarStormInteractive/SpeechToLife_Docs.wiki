@@ -3,6 +3,10 @@ This document contains the basic steps to set up voice recognition on a game paw
 ## Setup Voice Recognition Models
 Follow the steps to add some voice recognition models [here](https://github.com/SolarStormInteractive/SpeechToLife_Docs/wiki/Adding-Speech-Models). This is a requirement for all further steps.
 
+Ensure your package settings is setup to package the models by opening project settings and under Project->Packaging add 'SpeechToLife' to the 'Additional Non-Asset Directories to Copy' array like so:
+
+<img src="https://github.com/SolarStormInteractive/SpeechToLife_Docs/blob/main/Images/package_settings.png">
+
 ## Add a SpeechToLife Component to your actor, pawn, or character
 Find SpeechToLife in the drop-down
 
