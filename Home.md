@@ -16,7 +16,7 @@ Grab the [example project](https://github.com/SolarStormInteractive/SpeechToLife
 * Runs on Mobile Android Devices
 * Supports many languages
 * Performant threaded implementation
-* Fuzzy matching library included for large sentence matching
+* **Bonus** Fuzzy matching library included for large sentence matching. This is a complete implementation that is blueprint accessible via functions prefixed with Fuzzy*
 
 ## Getting started and basic usage
 * [Adding new speech models](https://github.com/SolarStormInteractive/SpeechToLife_Docs/wiki/Adding-Speech-Models)
