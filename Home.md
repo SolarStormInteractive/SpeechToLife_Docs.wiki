@@ -14,6 +14,7 @@ Grab the [example project](https://github.com/SolarStormInteractive/SpeechToLife
 You can also download the pre-built Example project demo here:
 * [Android](https://drive.google.com/file/d/13LS9zfDIyamoAaAp50iQV_2QCHYG5CGX/view?usp=sharing)
 * [Windows 64bit](https://drive.google.com/file/d/1MHZvabS2nBEDL2ztkFuHlHPNWW_LfD6g/view?usp=sharing)
+* [Quest](https://drive.google.com/file/d/1GqRT9NQKZEEM1NSN3DjtEp2rA6Setzqx/view?usp=sharing)
 
 ## Key Features
 * Offline, no internet required, voice recognition
