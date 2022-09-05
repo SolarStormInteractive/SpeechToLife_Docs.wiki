@@ -1,9 +1,4 @@
 ## Permissions
-The plugin requires these permissions:
-* android.permission.READ_EXTERNAL_STORAGE
-* android.permission.WRITE_EXTERNAL_STORAGE
-
-It requires the external storage permissions to copy models out to be used. See the 'Models' section below for details.
 
 Optional:
 * android.permission.MODIFY_AUDIO_SETTINGS
