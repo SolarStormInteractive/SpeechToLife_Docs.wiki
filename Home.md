@@ -27,7 +27,7 @@ You can also download the pre-built Example project demo here:
 * [Adding new speech models](https://github.com/SolarStormInteractive/SpeechToLife_Docs/wiki/Adding-Speech-Models)
 * [Basic usage steps](https://github.com/SolarStormInteractive/SpeechToLife_Docs/wiki/Basic-Usage)
 * [Android / Quest platform details](https://github.com/SolarStormInteractive/SpeechToLife_Docs/wiki/Android-Details)
-* [Any Audio Input](https://github.com/SolarStormInteractive/SpeechToLife_Docs/wiki/Any-Audio-Input)
+* [Any Audio Input/Source](https://github.com/SolarStormInteractive/SpeechToLife_Docs/wiki/Any-Audio-Input)
 
 ## Technical
 * [Info and Technical Specifications](https://github.com/SolarStormInteractive/SpeechToLife_Docs/wiki/Info-And-Technical)
