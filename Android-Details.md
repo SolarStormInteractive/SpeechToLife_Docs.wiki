@@ -21,6 +21,10 @@ And if not, request permission like this:
 
 A good example of this logical flow can be found in the example project [here](https://github.com/SolarStormInteractive/SpeechToLife_Example)
 
+## Things to consider
+* Once you get permission from the user to use the microphone using the above steps set a small 3-second delay before trying to open a microphone feed. It seems there is a small period of time where things need to settle on the permissions front before you can actually open a microphone feed.
+* Once you open a microphone feed using "Create Audio Capture" or an audio component, re-use that capture object or component for all microphone pulling, don't create more than one audio capture object or component as they usually conflict and leave the microphone stuff in an unresolvable state where you can never pull microphone audio again. This is a bug internally in the engine at the time of writing this (4.27-5.0).
+
 ## Models
 The models that you include with your project will be put into the APK itself. This will bloat the APK file size by a decent amount, 50-80 mb per model depending on the models you include. It is best to only include the models your project needs.
 
