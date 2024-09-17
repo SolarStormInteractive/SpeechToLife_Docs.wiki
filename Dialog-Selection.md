@@ -1,0 +1,5 @@
+Speech-To-Life V1.0.8 comes with a good dialog choices matcher built-in designed for easier matching of user speech to a list of dialog choices. It best supports English but has decent support for other languages too. You can choose to use this solution for your own projects or look at the C++ code in the project and modify it to work best for your project. It takes advantage of the already built-in fuzzy matching library included with Speech-To-Life, but also supports turning numbers into words for the better matching. It first does a simple word by word match to see if most words the user said match a sentence, and then if it doesn't find anything moves onto using the Fuzzy matching.
+
+Here is an example blueprint of using these matching functions:
+
+[https://blueprintue.com/blueprint/qc-m0cad/](https://blueprintue.com/blueprint/qc-m0cad/)
